@@ -1,9 +1,27 @@
-Agency Jekyll theme
-====================
+Agency Eleventy theme
+=====================
 
 Agency theme based on [Agency bootstrap theme ](https://startbootstrap.com/template-overviews/agency/)
 
 # How to use
+
+Install dependencies:
+
+```sh
+npm install
+```
+
+Run a local development server:
+
+```sh
+npm run serve
+```
+
+Build the site:
+
+```sh
+npm run build
+```
 
 ###Portfolio 
 
@@ -24,7 +42,4 @@ Images are in '/img/team/'
 
 # Demo
 
-View this jekyll theme in action [here](https://y7kim.github.io/agency-jekyll-theme)
-
-=========
-For more details, read [documentation](http://jekyllrb.com/)
+View the original Jekyll theme in action [here](https://y7kim.github.io/agency-jekyll-theme)

@@ -1,24 +1,18 @@
-  <footer>
+<!-- Footer-->
+    <footer class="footer py-4">
         <div class="container">
-            <div class="row">
-                <div class="col-md-4">
+            <div class="row align-items-center">
+                <div class="col-lg-4 text-lg-start">
                     <span class="copyright">Copyright &copy; {{ site.title }} {{ 'now' | date: "%Y" }}</span>
                 </div>
-                <div class="col-md-4">
-                    <ul class="list-inline social-buttons">
+                <div class="col-lg-4 my-3 my-lg-0">
                         {% for network in site.social %}
-                        <li><a href="{{ network.url }}"><i class="fa fa-{{ network.title }}"></i></a>
-                        </li>
+                        <a class="btn btn-dark btn-social mx-2" href="{{ network.url }}" aria-label="{{ network.title | capitalize }}"><i class="fab fa-{{ network.title }}"></i></a>
                         {% endfor %}
-                    </ul>
                 </div>
-                <div class="col-md-4">
-                    <ul class="list-inline quicklinks">
-                        <li><a href="#">Privacy Policy</a>
-                        </li>
-                        <li><a href="#">Terms of Use</a>
-                        </li>
-                    </ul>
+                <div class="col-lg-4 text-lg-end">
+                        <a class="link-dark text-decoration-none me-3" href="#!">Privacy Policy</a>
+                        <a class="link-dark text-decoration-none" href="#!">Terms of Use</a>
                 </div>
             </div>
         </div>

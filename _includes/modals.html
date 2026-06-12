@@ -1,40 +1,40 @@
- <!-- Portfolio Modals -->
- {% for post in site.posts %}
-    <div class="portfolio-modal modal fade" id="portfolioModal{{ post.modal-id }}" tabindex="-1" role="dialog" aria-hidden="true">
+<!-- Portfolio Modals-->
+{% for post in site.posts %}
+    <div class="portfolio-modal modal fade" id="portfolioModal{{ post.modal_id }}" tabindex="-1" role="dialog" aria-hidden="true">
+        <div class="modal-dialog">
         <div class="modal-content">
-            <div class="close-modal" data-dismiss="modal">
-                <div class="lr">
-                    <div class="rl">
-                    </div>
-                </div>
-            </div>
+            <div class="close-modal" data-bs-dismiss="modal"><img src="{{ "/assets/img/close-icon.svg" | prepend: site.baseurl }}" alt="Close modal" /></div>
             <div class="container">
-                <div class="row">
-                    <div class="col-lg-8 col-lg-offset-2">
+                <div class="row justify-content-center">
+                    <div class="col-lg-8">
                         <div class="modal-body">
-                            <h2>{{ post.title }}</h2>
-                            <hr class="star-primary">
-                            <img src="img/portfolio/{{ post.img }}" class="img-responsive img-centered" alt="{{ post.alt }}">
+                            <h2 class="text-uppercase">{{ post.title }}</h2>
+                            <p class="item-intro text-muted">{{ post.subtitle }}</p>
+                            <img class="img-fluid d-block mx-auto" src="{{ "/assets/img/portfolio/" | prepend: site.baseurl }}{{ post.modal_id }}.jpg" alt="{{ post.alt }}" />
                             <p>{{ post.description }}</p>
-                            <ul class="list-inline item-details">
-                                <li>Client:
-                                    <strong><a href="http://startbootstrap.com">{{ post.client }}</a>
-                                    </strong>
+                            <ul class="list-inline">
+                                <li>
+                                    <strong>Client:</strong>
+                                    {{ post.client }}
                                 </li>
-                                <li>Date:
-                                    <strong><a href="http://startbootstrap.com">{{ post.project-date }}</a>
-                                    </strong>
+                                <li>
+                                    <strong>Date:</strong>
+                                    {{ post.project_date }}
                                 </li>
-                                <li>Service:
-                                    <strong><a href="http://startbootstrap.com">{{ post.category }}</a>
-                                    </strong>
+                                <li>
+                                    <strong>Service:</strong>
+                                    {{ post.category }}
                                 </li>
                             </ul>
-                            <button type="button" class="btn btn-default" data-dismiss="modal"><i class="fa fa-times"></i> Close</button>
+                            <button class="btn btn-primary btn-xl text-uppercase" data-bs-dismiss="modal" type="button">
+                                <i class="fas fa-xmark me-1"></i>
+                                Close Project
+                            </button>
                         </div>
                     </div>
                 </div>
             </div>
+        </div>
         </div>
     </div>
 {% endfor %}
