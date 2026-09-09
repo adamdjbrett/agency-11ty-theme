@@ -1,6 +1,6 @@
 module.exports = {
-  url: "https://y7kim.github.io",
-  baseurl: "/agency-jekyll-theme",
+  url: "https://adamdjbrett.github.io",
+  baseurl: "/agency-11ty-theme",
   title: "Awesome Title",
   email: "your-email@domain.com",
   description:

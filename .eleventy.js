@@ -42,6 +42,6 @@ module.exports = function (eleventyConfig) {
     htmlTemplateEngine: "liquid",
     markdownTemplateEngine: "liquid",
     templateFormats: ["html", "md", "markdown", "liquid", "xml"],
-    pathPrefix: "/agency-jekyll-theme/"
+    pathPrefix: "/agency-11ty-theme/"
   };
 };
