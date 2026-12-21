@@ -1,11 +1,11 @@
 module.exports = function (eleventyConfig) {
-  eleventyConfig.ignores.add("_posts/**");
+  eleventyConfig.ignores.add("src/_posts/**");
   eleventyConfig.ignores.add("README.md");
-  eleventyConfig.ignores.add("feed.xml");
+  eleventyConfig.ignores.add("src/feed.xml");
 
-  eleventyConfig.addPassthroughCopy("assets");
-  eleventyConfig.addPassthroughCopy({ "css/styles.css": "css/styles.css" });
-  eleventyConfig.addPassthroughCopy({ "js/scripts.js": "js/scripts.js" });
+  eleventyConfig.addPassthroughCopy("src/assets");
+  eleventyConfig.addPassthroughCopy({ "src/css/styles.css": "css/styles.css" });
+  eleventyConfig.addPassthroughCopy({ "src/js/scripts.js": "js/scripts.js" });
 
   eleventyConfig.addFilter("date_to_rfc822", function (value) {
     const date = value ? new Date(value) : new Date();
@@ -33,11 +33,9 @@ module.exports = function (eleventyConfig) {
 
   return {
     dir: {
-      input: ".",
+      input: "src",
       output: "_site",
-      includes: "_includes",
-      layouts: "_layouts",
-      data: "_data"
+      layouts: "_layouts"
     },
     htmlTemplateEngine: "liquid",
     markdownTemplateEngine: "liquid",

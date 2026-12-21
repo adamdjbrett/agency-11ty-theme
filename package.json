@@ -5,8 +5,8 @@
   "description": "Agency theme converted from Jekyll to Eleventy.",
   "scripts": {
     "build": "eleventy",
-    "serve": "eleventy --serve",
-    "clean": "rm -rf _site"
+    "clean": "rm -rf _site",
+    "dev": "eleventy --serve --port=8080"
   },
   "devDependencies": {
     "@11ty/eleventy": "^3.1.2"
